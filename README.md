@@ -1,0 +1,73 @@
+# Chrome Extension Monetization 2026 Benchmark
+
+Category-level monetization and 10k+ user distribution across **350,377** Chrome Web Store extensions (themes excluded), captured **December 25, 2026**.
+
+## Key Findings
+
+- **Overall IAP adoption**: **28,411 / 350,377** extensions (**8.11%**) list in-app purchases.
+- **10k+ user tier**: **7,467** extensions (**2.13%**) reach 10,000+ users; **584** of them (**7.82%**) use in-app purchases.
+- **Highest monetization categories**:
+  - `productivity/communication`: **13.16%** IAP overall (**17.44%** among 10k+ extensions)
+  - `productivity/education`: **10.29%** IAP overall (**13.66%** among 10k+)
+  - `lifestyle/social`: **10.12%** IAP overall (**11.63%** among 10k+)
+  - `productivity/workflow`: **10.11%** IAP overall (**6.70%** among 10k+)
+- **Lowest monetization categories**: `lifestyle/fun` (**1.61%**), `lifestyle/games` (**2.03%**), `make_chrome_yours/functionality` (**3.18%**), and `lifestyle/news` (**3.73%**).
+
+## All 18 Extension Categories
+
+| Category | Total Extensions | With IAP | IAP % | 10k+ Users | 10k+ Share | 10k+ & IAP | 10k+ IAP % |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| `productivity/communication` | 9,435 | 1,242 | 13.16% | 86 | 0.91% | 15 | 17.44% |
+| `productivity/education` | 15,766 | 1,622 | 10.29% | 183 | 1.16% | 25 | 13.66% |
+| `lifestyle/social` | 8,883 | 899 | 10.12% | 344 | 3.87% | 40 | 11.63% |
+| `productivity/workflow` | 58,271 | 5,891 | 10.11% | 2,269 | 3.89% | 152 | 6.70% |
+| `productivity/tools` | 138,408 | 13,071 | 9.44% | 1,877 | 1.36% | 210 | 11.19% |
+| `make_chrome_yours/privacy` | 8,315 | 713 | 8.57% | 204 | 2.45% | 22 | 10.78% |
+| `lifestyle/shopping` | 11,617 | 880 | 7.58% | 297 | 2.56% | 11 | 3.70% |
+| `lifestyle/well_being` | 3,705 | 236 | 6.37% | 25 | 0.67% | 3 | 12.00% |
+| `lifestyle/household` | 840 | 48 | 5.71% | 3 | 0.36% | 0 | 0.00% |
+| `productivity/developer` | 35,016 | 1,821 | 5.20% | 673 | 1.92% | 32 | 4.75% |
+| `lifestyle/travel` | 1,212 | 63 | 5.20% | 8 | 0.66% | 0 | 0.00% |
+| `lifestyle/art` | 4,474 | 232 | 5.19% | 77 | 1.72% | 6 | 7.79% |
+| `lifestyle/entertainment` | 8,934 | 436 | 4.88% | 152 | 1.70% | 13 | 8.55% |
+| `make_chrome_yours/accessibility` | 9,434 | 380 | 4.03% | 489 | 5.18% | 23 | 4.70% |
+| `lifestyle/news` | 2,037 | 76 | 3.73% | 36 | 1.77% | 1 | 2.78% |
+| `make_chrome_yours/functionality` | 13,588 | 432 | 3.18% | 235 | 1.73% | 17 | 7.23% |
+| `lifestyle/games` | 9,459 | 192 | 2.03% | 160 | 1.69% | 2 | 1.25% |
+| `lifestyle/fun` | 10,983 | 177 | 1.61% | 349 | 3.18% | 12 | 3.44% |
+
+## Data Notes
+
+- Snapshot covers **Chrome Web Store extensions only** (`extensionType=1`, excluding ~80k themes).
+- Counts reflect store-declared `hasInAppPurchases` metadata. Extensions that monetize purely via external SaaS logins without declaring in-app purchases are not counted under IAP.
+- User counts are rounded buckets reported by the Chrome Web Store.
+
+## Quick CLI
+
+Requires Python 3 standard library only (zero external packages).
+
+```bash
+# List all 18 categories sorted by IAP rate
+python3 scripts/score_category.py
+
+# Filter by minimum IAP %
+python3 scripts/score_category.py --min-iap 8.0
+
+# Inspect a specific category
+python3 scripts/score_category.py communication
+```
+
+## Related Resources & Companion Benchmarks
+
+- Custom competitor pricing teardowns & 2026 SaaS pricing CSV sample: [TeardownDesk Pricing Data](https://audit.windtask.com/pricing-data)
+- Free AI API credits & low-cost VPS cost comparison: [FreeStack](https://credits.windsail.link)
+- Companion open MIT benchmark repositories:
+  - [`indie-saas-pricing-benchmark-2026`](https://github.com/WooodHead/indie-saas-pricing-benchmark-2026) — SaaS pricing percentiles & 12 functional need-tag groups
+  - [`saas-payment-stack-benchmark-2026`](https://github.com/WooodHead/saas-payment-stack-benchmark-2026) — Payment processor adoption & fee calculator CLI
+  - [`saas-growth-channels-2026-benchmark`](https://github.com/WooodHead/saas-growth-channels-2026-benchmark) — 9 distribution channels across 31,294 software products
+  - [`saas-free-tier-and-trial-benchmark-2026`](https://github.com/WooodHead/saas-free-tier-and-trial-benchmark-2026) — 24-category free-tier vs free-trial vs quote-only data
+  - [`free-llm-api-and-vps-2026-benchmark`](https://github.com/WooodHead/free-llm-api-and-vps-2026-benchmark) — Free LLM API tiers & monthly VPS deployment scenarios
+
+## License
+
+MIT — free to use, modify, and cite with attribution.
