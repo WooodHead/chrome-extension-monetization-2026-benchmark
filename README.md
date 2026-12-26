@@ -2,6 +2,10 @@
 
 Category-level monetization and 10k+ user distribution across **350,377** Chrome Web Store extensions (themes excluded), captured **December 25, 2026**.
 
+- **Interactive web filter & CSV download:** https://audit.windtask.com/chrome-extensions
+- **Custom 25-competitor pricing & review pack ($20 one-time):** https://audit.windtask.com/chrome-extensions#order
+- **Stripe vs MoR payment fee calculator (2026):** https://audit.windtask.com/payment-fees
+
 ## Key Findings
 
 - **Overall IAP adoption**: **28,411 / 350,377** extensions (**8.11%**) list in-app purchases.
