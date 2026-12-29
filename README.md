@@ -75,3 +75,11 @@ python3 scripts/score_category.py communication
 ## License
 
 MIT — free to use, modify, and cite with attribution.
+
+## Live Data APIs & Remote MCP
+
+- **Remote MCP (free, no key)**: `https://mcp.windtask.com/mcp` ([docs](https://mcp.windtask.com/))
+- **Bulk Pay-Per-Event APIs (Apify Store)**:
+  - [Chrome Web Store Scraper (310k+ Extensions, $1.50/1K)](https://apify.com/windseed/chrome-web-store-intelligence)
+  - [Apple App Store Scraper (5.3M Apps, $1.50/1K)](https://apify.com/windseed/apple-app-store-intelligence)
+  - [Google Play Scraper (2.5M+ Apps, $1.20/1K)](https://apify.com/windseed/google-play-store-intelligence)
