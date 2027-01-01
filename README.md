@@ -78,8 +78,16 @@ MIT — free to use, modify, and cite with attribution.
 
 ## Live Data APIs & Remote MCP
 
+- **MarketScope Remote MCP (10 free calls/day, no key)**: `claude mcp add --transport http marketscope https://marketscope.windseed.app/mcp` — query 310k Chrome extensions, 5.3M iOS apps, 2.57M Android apps, 259k digital products & 31.6k SaaS pricing pages ([docs & $19 credit pack / $19/mo](https://marketscope.windseed.app/#pricing))
 - **Remote MCP (free, no key)**: `https://mcp.windtask.com/mcp` ([docs](https://mcp.windtask.com/))
 - **Bulk Pay-Per-Event APIs (Apify Store)**:
   - [Chrome Web Store Scraper (310k+ Extensions, $1.50/1K)](https://apify.com/windseed/chrome-web-store-intelligence)
   - [Apple App Store Scraper (5.3M Apps, $1.50/1K)](https://apify.com/windseed/apple-app-store-intelligence)
   - [Google Play Scraper (2.5M+ Apps, $1.20/1K)](https://apify.com/windseed/google-play-store-intelligence)
+- **Instant Datasets & Audit Packs (Dodo Payments)**: [300 Paid Chrome & iOS Niches Database ($9)](https://windseed.app/app-niches-database?from=chrome-ext-benchmark) · [165-Check SEO & Email Audit Pack ($29)](https://audit.windtask.com/email-deliverability)
+
+> **Partner Disclosure:** Links below use tracked referral redirects on `windseed.app/go/`. We may earn a commission if you upgrade, at no extra cost to you.
+
+- [Firecrawl — 10% off paid plans](https://windseed.app/go/firecrawl?from=chrome-ext-benchmark&surface=github&placement=readme) — turn store pages, pricing sheets, and user docs into clean structured data.
+- [Flare — 10-day free trial](https://windseed.app/go/flare?from=chrome-ext-benchmark&surface=github&placement=readme) — track extension backend API and billing webhook errors in real time.
+- [Mailcoach — Pay per email sent](https://windseed.app/go/mailcoach?from=chrome-ext-benchmark&surface=github&placement=readme) — deliver onboarding emails, receipts, and renewal reminders without per-subscriber tiers.
