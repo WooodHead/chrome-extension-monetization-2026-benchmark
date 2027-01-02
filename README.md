@@ -78,7 +78,7 @@ MIT — free to use, modify, and cite with attribution.
 
 ## Live Data APIs & Remote MCP
 
-- **MarketScope Remote MCP (10 free calls/day, no key)**: `claude mcp add --transport http marketscope https://marketscope.windseed.app/mcp` — query 310k Chrome extensions, 5.3M iOS apps, 2.57M Android apps, 259k digital products & 31.6k SaaS pricing pages ([docs & $19 credit pack / $19/mo](https://marketscope.windseed.app/#pricing))
+- **MarketScope Remote MCP (2 free calls/day, no key)**: `claude mcp add --transport http marketscope https://marketscope.windseed.app/mcp` — query 310k Chrome extensions, 5.3M iOS apps, 2.57M Android apps, 475k+ digital products (52 stores) & 31.6k SaaS pricing pages ([docs & $19 credit pack / $19/mo](https://marketscope.windseed.app/#pricing))
 - **Remote MCP (free, no key)**: `https://mcp.windtask.com/mcp` ([docs](https://mcp.windtask.com/))
 - **Bulk Pay-Per-Event APIs (Apify Store)**:
   - [Chrome Web Store Scraper (310k+ Extensions, $1.50/1K)](https://apify.com/windseed/chrome-web-store-intelligence)
